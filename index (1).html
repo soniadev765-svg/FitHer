@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FitHer Women Gym</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style>
+  html { scroll-behavior: smooth; }
+</style>
+</head>
+
+<body class="bg-pink-50 text-gray-800">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-md fixed w-full top-0 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-pink-600">FitHer Gym</h1>
+
+    <nav class="space-x-6 hidden md:block">
+      <a href="#home" class="hover:text-pink-600">Home</a>
+      <a href="#about" class="hover:text-pink-600">About</a>
+      <a href="#programs" class="hover:text-pink-600">Programs</a>
+      <a href="#pricing" class="hover:text-pink-600">Pricing</a>
+      <a href="#contact" class="hover:text-pink-600">Contact</a>
+    </nav>
+
+    <button class="bg-pink-600 text-white px-4 py-2 rounded-full">
+      Join Now
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="pt-28">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 items-center gap-10 p-6">
+
+    <div>
+      <h2 class="text-4xl font-bold leading-tight">
+        Empower Your <span class="text-pink-600">Fitness Journey</span>
+      </h2>
+
+      <p class="mt-4 text-gray-600">
+        Women-only gym designed for strength, confidence & transformation.
+      </p>
+
+      <button class="mt-6 bg-pink-600 text-white px-6 py-3 rounded-full hover:bg-pink-700">
+        Start Training
+      </button>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+      class="rounded-2xl shadow-xl"
+    />
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="bg-white py-16 mt-10">
+  <div class="max-w-6xl mx-auto text-center px-4">
+    <h2 class="text-3xl font-bold">About Us</h2>
+    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+      FitHer Gym is a premium women fitness center providing professional trainers,
+      safe environment, modern equipment and personalized workout plans.
+    </p>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="py-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold">Our Programs</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 mt-10">
+
+      <div class="bg-white p-5 rounded-xl shadow">
+        <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba"
+        class="rounded-lg h-40 w-full object-cover"/>
+        <h3 class="font-bold mt-3">Weight Loss</h3>
+        <p class="text-gray-600">Burn fat & get fit fast.</p>
+      </div>
+
+      <div class="bg-white p-5 rounded-xl shadow">
+        <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74"
+        class="rounded-lg h-40 w-full object-cover"/>
+        <h3 class="font-bold mt-3">Strength Training</h3>
+        <p class="text-gray-600">Build strong muscles.</p>
+      </div>
+
+      <div class="bg-white p-5 rounded-xl shadow">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+        class="rounded-lg h-40 w-full object-cover"/>
+        <h3 class="font-bold mt-3">Yoga & Flexibility</h3>
+        <p class="text-gray-600">Relax body & mind.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="bg-white py-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold">Pricing Plans</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 mt-10">
+
+      <div class="p-6 bg-pink-50 rounded-xl shadow">
+        <h3 class="font-bold text-xl">Basic</h3>
+        <p class="text-3xl font-bold text-pink-600 mt-2">$10</p>
+        <p class="text-gray-600">Per Month</p>
+      </div>
+
+      <div class="p-6 bg-pink-100 rounded-xl shadow border-2 border-pink-500">
+        <h3 class="font-bold text-xl">Standard</h3>
+        <p class="text-3xl font-bold text-pink-600 mt-2">$20</p>
+        <p class="text-gray-600">Per Month</p>
+      </div>
+
+      <div class="p-6 bg-pink-50 rounded-xl shadow">
+        <h3 class="font-bold text-xl">Premium</h3>
+        <p class="text-3xl font-bold text-pink-600 mt-2">$30</p>
+        <p class="text-gray-600">Per Month</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section id="contact" class="py-16">
+  <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow">
+
+    <h2 class="text-3xl font-bold text-center">Contact Us</h2>
+
+    <form id="contactForm" class="mt-6 space-y-4">
+
+      <input type="text" id="name" placeholder="Your Name"
+      class="w-full p-3 border rounded">
+
+      <input type="email" id="email" placeholder="Your Email"
+      class="w-full p-3 border rounded">
+
+      <textarea id="message" placeholder="Your Message"
+      class="w-full p-3 border rounded"></textarea>
+
+      <button type="submit"
+      class="w-full bg-pink-600 text-white p-3 rounded hover:bg-pink-700">
+        Send Message
+      </button>
+
+    </form>
+
+    <p id="msg" class="text-center mt-4"></p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-pink-600 text-white text-center p-6">
+  © 2026 FitHer Gym | All Rights Reserved
+</footer>
+
+<!-- JS SCRIPT -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let msg = document.getElementById("message").value;
+
+  if(name === "" || email === "" || msg === ""){
+    document.getElementById("msg").innerText = "Please fill all fields!";
+    document.getElementById("msg").style.color = "red";
+  } else {
+    document.getElementById("msg").innerText = "Message sent successfully!";
+    document.getElementById("msg").style.color = "green";
+  }
+});
+</script>
+
+</body>
+</html>
